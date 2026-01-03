@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            text-decoration: none;
+        }
+        header{
+            width:100px;
+            height: 70vh;
+            overflow: hidden;
+            position: relative;
+            object-fit: cover;
+        }
+        .header-image{
+            position: absolute;
+            top:-20vh;
+            z-index: -1;
+    
+            
+        
+        }
+        .nav{
+            display: flex;
+            justify-content: space-between;
+            color: white;
+            font-size: 1em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .nav-bar{
+            display: flex;
+        }
+        .nav nav-bar li{
+            font-size: 1em;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: lighter;
+            padding-left: 30px;
+            list-style: none;
+        }
+        .head{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-top: 7vh;
+            align-items: center;
+        }
+        .logo{
+            width: 20vw;
+        }
+        .head h3{
+            font-size: 2.1em;
+            color: whitesmoke;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .head h1{
+            color: whitesmoke;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            position: relative;
+            bottom: 45px;
+        }
+        .search{
+            display: flex;
+            width: 55vw;
+            align-items: center;
+            justify-content: flex-start;
+            border-radius: 10px;
+            background-color: white;
+            padding: 5px 0;
+        }
+        .search input{
+            outline:none;
+            border:none;
+            width: 50%;
+            padding-left: 10px;
+            font-size: 15px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+        .search p{
+            color:grey;
+            border-right: 1px solid grey;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 15px;
+            padding-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <div>
+                <h4>Get the App</h4>
+            </div>
+            <ul class="nav-bar">
+                <li>Add Restaurant</li>
+                <li>Log in</li>
+                <li>Sign up</li>
+            </ul>
+        </div>
+    </header>
+    <div class="head">
+        <h1>Zomato</h1>
+        <h3>Discover the best food & drinks in Delhi NCR</h3>
+        <div class="search">
+            <p> Ywca, 1,Ashok Rd, Hanu</p>
+            <input type="text" placeholder="search for Restaurant, cuisine or a dish">
+        </div>
+        <div class="header-image">
+            <img src="https://b.zmtcdn.com/web_assets/81f3ff974d82520780078ba1cfbd453a1583259680.png">
+        </div>
+    </div>
+</body>
+
+</html>
